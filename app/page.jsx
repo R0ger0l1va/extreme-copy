@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import { assetPath } from './asset-path';
 import {
   ArrowDown, ArrowRight, ArrowUpRight, Database, HardDrive,
   MessageCircle, Phone, Smartphone,
@@ -51,7 +52,7 @@ export default function Home() {
             </div>
           </div>
           <div className="hero-image">
-            <Image {...hero.image} sizes="(max-width: 760px) 94vw, 52vw" preload />
+            <Image {...hero.image} src={assetPath(hero.image.src)} sizes="(max-width: 760px) 94vw, 52vw" preload />
           </div>
         </section>
 

@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { assetPath } from './asset-path';
 import { Download, Search } from 'lucide-react';
 
 const normalize = (text) => text.toLocaleLowerCase('es').replaceAll('ñ', '\uE000')
@@ -31,7 +32,7 @@ export default function Catalog({ config, categories }) {
       <div className="container">
         <div className="catalog-heading">
           <h2 id="catalog-title">{config.title}</h2>
-          <a className="button primary" href={config.pdf} download>
+          <a className="button primary" href={assetPath(config.pdf)} download>
             <Download aria-hidden size={18} /> {config.download}
           </a>
         </div>
@@ -71,7 +72,7 @@ export default function Catalog({ config, categories }) {
             {visible.map(({ image, title }) => (
               <li key={image ?? title}>
                 <span>{title}</span>
-                {image && <img src={image} alt="" loading="lazy" decoding="async" />}
+                {image && <img src={assetPath(image)} alt="" loading="lazy" decoding="async" />}
               </li>
             ))}
           </ul>

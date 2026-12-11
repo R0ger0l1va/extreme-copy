@@ -5,4 +5,6 @@
 /.agents/
 /.codex/
 /.aws/
-/public/catalog/
+/public/catalog/catalogo-extreme-copy.pdf
+
+/public/catalog/*.jpg

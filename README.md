@@ -33,7 +33,13 @@ Los títulos y las rutas de las portadas están en `content/catalog.json`.
 En `content/site.json`, la sección `catalog` controla los textos, la ruta
 del PDF y la cantidad de resultados por página.
 
-Las portadas optimizadas y el PDF se guardan en `public/catalog/`. Esta
-carpeta se mantiene local mientras se revisa el material que se publicará.
+Las portadas optimizadas y el PDF se guardan en `public/catalog/`.
 Para regenerar el PDF tras editar el catálogo, instala Chromium y ejecuta
 `node scripts/catalog-pdf.mjs` desde la carpeta del proyecto.
+
+GitHub Actions publica la exportación estática en GitHub Pages al actualizar
+la rama `main`. El flujo genera el PDF antes de compilar.
+
+Las portadas empaquetadas en `catalog-assets/` se extraen al iniciar o
+compilar la landing. Para versionar una portada nueva, añádela de forma
+explícita con `git add -f public/catalog/archivo.jpg`.

@@ -1,12 +1,17 @@
-name: Compilar landing
+name: Compilar y publicar landing
 
 on:
   push:
     branches: [main]
   pull_request:
+  workflow_dispatch:
 
 permissions:
   contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -18,5 +23,27 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
+      - run: node scripts/unpack-catalog.mjs
+      - run: CHROMIUM=google-chrome node scripts/catalog-pdf.mjs
       - run: npm run build
-      - run: test -s out/index.html && test -s out/repair-hero.webp
+        env:
+          NEXT_PUBLIC_BASE_PATH: /${{ github.event.repository.name }}
+      - run: test -s out/index.html && test -s out/repair-hero.webp && test -s out/catalog/catalogo-extreme-copy.pdf
+      - uses: actions/upload-pages-artifact@v4
+        if: github.ref == 'refs/heads/main'
+        with:
+          path: out
+
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
