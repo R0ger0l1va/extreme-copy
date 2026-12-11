@@ -18,8 +18,18 @@
     "tagline": "Tu solución tecnológica, en buenas manos."
   },
   "navigation": [
-    { "label": "Servicios", "href": "#servicios" },
-    { "label": "Contacto", "href": "#contacto" }
+    {
+      "label": "Servicios",
+      "href": "#servicios"
+    },
+    {
+      "label": "Catálogo",
+      "href": "#catalogo"
+    },
+    {
+      "label": "Contacto",
+      "href": "#contacto"
+    }
   ],
   "hero": {
     "eyebrow": "Servicios tecnológicos",
@@ -74,5 +84,20 @@
   "accessibility": {
     "skip": "Saltar al contenido",
     "navigation": "Navegación principal"
+  },
+  "catalog": {
+    "title": "Catálogo de Extreme Copy",
+    "download": "Descargar catálogo en PDF",
+    "pdf": "/catalog/catalogo-extreme-copy.pdf",
+    "categoriesLabel": "Tipo de contenido",
+    "searchLabel": "Buscar por título",
+    "searchPlaceholder": "Escribe un título",
+    "empty": "No encontramos títulos con esa búsqueda.",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "page": "Página {current} de {total}",
+    "result": "{count} títulos",
+    "index": "Contenido",
+    "pageSize": 36
   }
 }

@@ -4,6 +4,8 @@ import {
   MessageCircle, Phone, Smartphone,
 } from 'lucide-react';
 import site from '../content/site.json';
+import categories from '../content/catalog.json';
+import Catalog from './catalog';
 
 const serviceIcons = {
   'hard-drive': HardDrive,
@@ -70,6 +72,8 @@ export default function Home() {
             </div>
           </div>
         </section>
+
+        <Catalog config={site.catalog} categories={categories} />
 
         <section id="contacto" className="container contact" aria-labelledby="contact-title">
           <div>
