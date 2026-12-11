@@ -1,7 +1,8 @@
 import site from '../content/site.json';
+import { assetPath } from './asset-path';
 import './globals.css';
 
-export const metadata = site.metadata;
+export const metadata = { ...site.metadata, icons: { icon: assetPath(site.favicon) } };
 export const viewport = { themeColor: site.theme.background };
 
 export default function RootLayout({ children }) {
