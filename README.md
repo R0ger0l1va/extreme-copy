@@ -7,7 +7,7 @@ Landing de servicios tecnológicos en Next.js con exportación estática.
 Requiere Node.js 20.9 o posterior.
 
 ```sh
-npm install
+npm ci
 npm run dev
 ```
 
