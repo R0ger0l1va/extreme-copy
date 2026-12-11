@@ -1,0 +1,78 @@
+{
+  "language": "es",
+  "theme": {
+    "background": "#0c0c0c",
+    "surface": "#151515",
+    "border": "#2c2927",
+    "text": "#f9f7f4",
+    "muted": "#bcb6af",
+    "accent": "#ff781b"
+  },
+  "metadata": {
+    "title": "Extreme Copy | Servicios tecnológicos",
+    "description": "Reparación de discos duros HDD, recuperación de datos y servicio técnico para celulares."
+  },
+  "brand": {
+    "first": "Extreme",
+    "accent": "Copy",
+    "tagline": "Tu solución tecnológica, en buenas manos."
+  },
+  "navigation": [
+    { "label": "Servicios", "href": "#servicios" },
+    { "label": "Contacto", "href": "#contacto" }
+  ],
+  "hero": {
+    "eyebrow": "Servicios tecnológicos",
+    "title": "Soluciones para tus",
+    "accent": "equipos y datos.",
+    "description": "Reparamos discos duros, recuperamos archivos y ofrecemos asistencia para volver a usar tu celular.",
+    "action": "Escribir por WhatsApp",
+    "secondary": "Ver servicios",
+    "image": {
+      "src": "/repair-hero.webp",
+      "alt": "Disco duro abierto y celular sobre una mesa de trabajo con iluminación naranja",
+      "width": 1200,
+      "height": 800
+    }
+  },
+  "services": {
+    "title": "Nuestros servicios",
+    "items": [
+      {
+        "icon": "hard-drive",
+        "title": "Reparación de discos HDD",
+        "description": "Evaluamos discos duros con fallos para determinar qué reparación es posible."
+      },
+      {
+        "icon": "database",
+        "title": "Recuperación de datos",
+        "description": "Revisamos tu unidad para identificar las opciones de recuperación de archivos importantes."
+      },
+      {
+        "icon": "phone",
+        "title": "Desbloqueo de celulares",
+        "description": "Asistencia con bloqueos, cuentas Mi y contraseñas para propietarios del equipo."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Cuéntanos qué le pasa a tu equipo.",
+    "description": "Dinos el modelo y qué problema estás teniendo para orientarte sobre el siguiente paso.",
+    "whatsapp": {
+      "name": "Extreme",
+      "label": "WhatsApp",
+      "displayNumber": "6369 4490",
+      "number": "5363694490"
+    },
+    "phone": {
+      "name": "Eric",
+      "label": "Llamar",
+      "displayNumber": "5592 5640",
+      "number": "+5355925640"
+    }
+  },
+  "accessibility": {
+    "skip": "Saltar al contenido",
+    "navigation": "Navegación principal"
+  }
+}
